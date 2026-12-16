@@ -1,0 +1,23 @@
+{
+  "FileVersion": 3,
+  "Version": 100,
+  "VersionName": "1.0.0",
+  "FriendlyName": "ChildActor Refresh Tools",
+  "Description": "Safely refresh or force-rebuild nested ChildActor components on selected level actors with single-step Ctrl+Z undo and external-attachment protection.",
+  "Category": "Tools",
+  "CreatedBy": "Yi Qu (Each)",
+  "CreatedByURL": "https://space.bilibili.com/3493142491826888",
+  "CanContainContent": false,
+  "IsBetaVersion": false,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "ChildActorRefreshTools",
+      "Type": "Editor",
+      "LoadingPhase": "PostEngineInit",
+      "PlatformAllowList": [
+        "Win64"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Release artifacts
+dist/
+build/
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Unreal Engine build & local state
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.sln
+*.vcxproj*
+.vs/
+.idea/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
